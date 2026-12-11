@@ -29,9 +29,9 @@ function runUserChromeRules(win = window) {
 
   const baseCSS = `
     #ucm-main-dialog, #ucm-edit-dialog, #ucm-confirm-dialog {
-      padding: 15px; border: 1px solid var(--arrowpanel-border-color);
-      border-radius: 4px; background: var(--arrowpanel-background);
-      color: var(--arrowpanel-color); font-size: 14px; line-height: 14px;
+      padding: 15px; border: 1px solid var(--panel-border-color, ThreeDShadow);
+      border-radius: 4px; background: var(--panel-background-color, -moz-Dialog);
+      color: var(--panel-text-color, -moz-DialogText); font-size: 14px; line-height: 14px;
       box-shadow: 0 1px 4px color-mix(in srgb, currentColor 20%, transparent);
     }
     #ucm-main-dialog::backdrop, #ucm-edit-dialog::backdrop, #ucm-confirm-dialog::backdrop {
